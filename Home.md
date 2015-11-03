@@ -14,4 +14,6 @@ Welcome to the SimpleMakerThings wiki!
    * Uno
    * Adafruit
    * Trinket
-
+6. OpenWRT
+   * LUCI
+   * B.A.T.M.A.N.-adv 
